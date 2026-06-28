@@ -74,5 +74,4 @@ export const seedDatabase = async () => {
   batch.set(statsRef, tournamentStats);
 
   await batch.commit();
-  console.log("Database seeded successfully!");
 };

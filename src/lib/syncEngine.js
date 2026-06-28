@@ -177,7 +177,6 @@ export const checkAndProgressBracket = async (allTeams) => {
 
     if (needsUpdate) {
       await batch.commit();
-      console.log("Bracket progressed automatically.");
     }
   } catch (err) {
     console.error("Failed to progress bracket:", err);
